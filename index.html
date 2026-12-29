@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>ClashFree by Rehan - class timetables with no clashes</title>
+  <meta name="description" content="Choose your courses and see every timetable with no clashes. A free student project by Rehan, with demo data.">
+  <meta name="author" content="Rehan">
+  <meta name="theme-color" content="#16233f">
+  <meta property="og:title" content="ClashFree by Rehan">
+  <meta property="og:description" content="Choose your courses and see every timetable with no clashes. Demo data only.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>
+    // Set the colours before the page is drawn, so it does not flash.
+    try {
+      var saved = JSON.parse(localStorage.getItem('clashfree:theme'))
+    } catch (e) { saved = null }
+    var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+    if (dark) document.querySelector('meta[name="theme-color"]').content = '#1b2b4f'
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

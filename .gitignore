@@ -1,0 +1,8 @@
+samples/
+node_modules/
+dist/
+.env
+ACCOUNTS.md
+_backup/
+*.pdf
+!public/demo-timetable.pdf

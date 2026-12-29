@@ -1,0 +1,14 @@
+{
+  "App Studio": { "name": "App Building Studio", "field": "software" },
+  "Cloud": { "name": "Cloud Services", "field": "systems" },
+  "Coding 1": { "name": "Introduction to Coding", "field": "programming" },
+  "Coding 2": { "name": "Coding with Objects", "field": "programming" },
+  "Cyber Safe": { "name": "Cyber Safety", "field": "systems" },
+  "Data Stores": { "name": "Data Storage and Queries", "field": "databases" },
+  "Net Basics": { "name": "Network Basics", "field": "systems" },
+  "Num Logic": { "name": "Numbers and Logic", "field": "maths" },
+  "Smart Sys": { "name": "Smart Systems", "field": "ai" },
+  "Tech Talk": { "name": "Speaking about Technology", "field": "english" },
+  "UX": { "name": "User Experience Design", "field": "software" },
+  "Vision": { "name": "Image Recognition", "field": "ai" }
+}
