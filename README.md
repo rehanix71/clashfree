@@ -1,14 +1,14 @@
 # ClashFree
 
-**Live site:** https://clashfree.pages.dev (planned address, it may change)
+**Live site:** https://clashfree-7zu.pages.dev
 
 Choose your courses and see every class timetable with no clashes. A static website, made by Rehan, a student.
 
 Everything on the site is **demo data**. "Demo University" and its courses, sections and rooms are invented, so you can try every feature at once, with no upload. It is not an official university website.
 
 ## About this project
-- I first built this planner on 22 December 2026. ClashFree is made from that code for a hackathon, so it was not written from zero for the event.
-- I also run a separate version for my own university. No data of that university is in this project.
+- I started this project on 22 December 2026, inside the Cosmo Hacks build period (19 December to 18 January).
+- It began as a planner for my own university. ClashFree is the public hackathon version, with invented data. The university version is separate and private.
 
 ## Screenshots
 All screenshots show demo data: the invented timetable of "Demo University".
@@ -50,7 +50,7 @@ All screenshots show demo data: the invented timetable of "Demo University".
 - Use your own PDF with "Use my own file", and go back at any time. Its choices and saved timetables are separate from those of the demo
 - Download the demo timetable as a PDF, and open it with "Use my own file" to try the PDF reader
 - Each subject field has its own light colour, the same in light and dark mode
-- Light and dark mode, phone and laptop. On a phone you see one day at a time, with a button for each day
+- Light and dark mode, phone and laptop. On a phone, the switch "Day | Week" shows one day at a time, with a button for each day, or the full week in one grid
 
 ## How it works
 - `src/lib/timetable.js`: clash check and backtracking search
@@ -89,7 +89,7 @@ npm run build
 - With many courses it stops after 20,000 plans and asks for filters.
 
 ## How AI was used
-I built this project with help from two AI tools by Anthropic, Claude and Claude Code. They helped with the first version. Claude Code also did most of the work of turning it into ClashFree: it took out the data of my university, rewrote the tests and these documents, and took the screenshots.
+The problem, the choice of features, the decisions and the testing on a real phone are mine. Claude helped with planning, design and testing. Claude Code wrote most of the code from my instructions.
 
 The site itself uses no AI. Plans are found by normal code (a backtracking search) in your browser.
 

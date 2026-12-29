@@ -1,6 +1,6 @@
 // Draws a plan as a picture and shares it. Everything happens in the browser.
 
-export const SITE = 'clashfree.pages.dev'
+export const SITE = 'clashfree-7zu.pages.dev'
 const WIDTH = 1200
 const EDGE = 40
 const TIMES = 70
